@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Personal Details</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .student-box {
+            background-color: white;
+            width: 450px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        textarea {
+            height: 80px;
+            resize: none;
+        }
+
+        .gender {
+            width: auto;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="student-box">
+
+        <h2>Student Personal Details</h2>
+
+        <form>
+
+            <label>Student ID</label>
+            <input type="text" placeholder="Enter Student ID" required>
+
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter Student Name" required>
+
+            <label>Date of Birth</label>
+            <input type="date" required>
+
+            <label>Gender</label>
+
+            <input type="radio" name="gender" class="gender"> Male
+            <input type="radio" name="gender" class="gender"> Female
+            <input type="radio" name="gender" class="gender"> Other
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter Phone Number" required>
+
+            <label>Department</label>
+            <select required>
+                <option value="">Select Department</option>
+                <option>Computer Science Engineering</option>
+                <option>Information Technology</option>
+                <option>Electronics and Communication Engineering</option>
+                <option>Electrical and Electronics Engineering</option>
+                <option>Mechanical Engineering</option>
+                <option>Civil Engineering</option>
+            </select>
+
+            <label>Year</label>
+            <select required>
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <label>Address</label>
+            <textarea placeholder="Enter Address"></textarea>
+
+            <label>City</label>
+            <input type="text" placeholder="Enter City">
+
+            <label>Pincode</label>
+            <input type="text" placeholder="Enter Pincode">
+
+            <button type="submit">Submit Details</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
